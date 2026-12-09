@@ -1,20 +1,20 @@
 {
-  "name": "pdb_tools",
-  "package": "pdb-tools",
-  "version": "1.0.0",
-  "title": "مكتبة pdb_tools — مكتبة pdbtools للغة APL للغة APL",
-  "description": "مكتبة pdbtools للغة APL. كلمات عربية للغة APL تلف حزمة pdbtools.",
-  "entry": "pdb_tools_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pdb-tools"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pdb_tools"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pdb_tools"
+ "name": "pdb_tools",
+ "package": "pdb-tools",
+ "version": "1.0.0",
+ "title": "مكتبة pdb_tools للغة APL",
+ "description": "مكتبة pdbtools للغة APL. كلمات عربية للغة APL تلف حزمة pdbtools.",
+ "entry": "pdb_tools_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pdb-tools"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pdb_tools"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pdb_tools"
 }
